@@ -1,5 +1,7 @@
 **定义一个操作中的算法框架，而将一些步骤延迟到子类中。使得子类可以不改变一个算法的结构就可以重新定义该算法的某些特定步骤。**
 
+![Template_Method_UML](https://en.wikipedia.org/wiki/File:Template_Method_UML.svg)
+
 ### 优点：
 	* 封装不变部分，扩展可变部分
 	* 提取公共代码，便于维护
