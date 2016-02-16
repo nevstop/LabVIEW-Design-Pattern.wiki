@@ -14,8 +14,5 @@
 
 
 参考资料：
-
-设计模式之禅
-
-LabVIEW 设计模式汇总
-* https://decibel.ni.com/content/docs/DOC-2875
+* [设计模式之禅](http://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B00INI842W)
+* [LabVIEW 设计模式汇总](https://decibel.ni.com/content/docs/DOC-2875)
