@@ -17,8 +17,5 @@ UML：
 
 
 ###参考：
-Singleton ： wikipedia
-https://en.wikipedia.org/wiki/Singleton_pattern
-
-Singleton Pattern
-https://decibel.ni.com/content/docs/DOC-13462
+- [Singleton ： wikipedia](https://en.wikipedia.org/wiki/Singleton_pattern)
+- [Singleton Pattern](https://decibel.ni.com/content/docs/DOC-13462)

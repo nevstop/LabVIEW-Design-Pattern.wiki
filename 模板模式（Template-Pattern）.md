@@ -18,10 +18,8 @@
 	* 在一些开源框架中也有很多应用
 
 ### 参考：
-Template method pattern：Wikipedia
-https://en.wikipedia.org/wiki/Template_method_pattern
-Template Method (aka Channeling) Pattern
-https://decibel.ni.com/content/docs/DOC-13725
+- [Template method pattern：Wikipedia](https://en.wikipedia.org/wiki/Template_method_pattern)
+- [Template Method (aka Channeling) Pattern](https://decibel.ni.com/content/docs/DOC-13725)
 
 
 
