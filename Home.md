@@ -12,6 +12,7 @@
 - **开闭原则** (Open CLosed Principle)
 	- 类、模块、函数对扩展开放，对修改关闭。
 
+![0](https://cloud.githubusercontent.com/assets/8196752/13945041/44b431d6-f045-11e5-88b4-ba950d5071b8.jpg)
 
 ##参考资料
 * [设计模式之禅](http://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B00INI842W)
